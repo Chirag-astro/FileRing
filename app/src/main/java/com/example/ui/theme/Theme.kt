@@ -44,7 +44,7 @@ val FileRingShapes = Shapes(
 )
 
 @Composable
-fun DialTheme(
+fun FileRingTheme(
     content: @Composable () -> Unit
 ) {
     MaterialTheme(

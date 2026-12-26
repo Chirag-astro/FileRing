@@ -98,7 +98,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import com.example.R
-import com.example.core.haptics.ArcHaptics
+import com.example.core.haptics.RingHaptics
 import com.example.core.model.ConversionResult
 import com.example.core.model.DetectedFile
 import com.example.core.model.FileFormat
@@ -129,7 +129,7 @@ import kotlin.math.sin
 @Composable
 fun RadialConverterOverlay(
     state: WheelUiState,
-    haptics: ArcHaptics,
+    haptics: RingHaptics,
     hapticsEnabled: Boolean,
     isSystemShareOverlay: Boolean,
     onHoverSlice: (Int?) -> Unit,
@@ -346,7 +346,7 @@ private fun FilePill(file: DetectedFile) {
 private fun InteractiveRadialWheel(
     file: DetectedFile,
     hoveredIndex: Int?,
-    haptics: ArcHaptics,
+    haptics: RingHaptics,
     hapticsEnabled: Boolean,
     onHoverSlice: (Int?) -> Unit,
     onCommitTarget: (FileFormat) -> Unit

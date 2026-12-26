@@ -21,7 +21,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.core.model.ConversionResult
 import com.example.ui.radial.RadialConverterOverlay
-import com.example.ui.theme.DialTheme
+import com.example.ui.theme.FileRingTheme
 import com.example.ui.util.FileActions
 import com.example.ui.viewmodel.ConverterViewModel
 import com.example.ui.viewmodel.WheelUiState
@@ -30,7 +30,7 @@ import java.io.File
 class ShareActivity : ComponentActivity() {
 
     private val viewModel: ConverterViewModel by viewModels {
-        val app = application as ArcShiftApp
+        val app = application as FileRingApp
         ConverterViewModel.Factory(app, app.container)
     }
 
@@ -48,7 +48,7 @@ class ShareActivity : ComponentActivity() {
         viewModel.inspectUri(sharedUri)
 
         setContent {
-            DialTheme {
+            FileRingTheme {
                 val context = LocalContext.current
                 val wheelState by viewModel.wheelState.collectAsStateWithLifecycle()
                 val settings by viewModel.settings.collectAsStateWithLifecycle()

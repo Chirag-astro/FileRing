@@ -11,7 +11,7 @@ data class ConverterSettings(
 )
 
 class PreferencesRepository(context: Context) {
-    private val prefs = context.getSharedPreferences("arcshift_prefs", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences("filering_prefs", Context.MODE_PRIVATE)
 
     private val _settings = MutableStateFlow(
         ConverterSettings(
