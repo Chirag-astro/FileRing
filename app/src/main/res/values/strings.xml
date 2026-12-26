@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">FileRing</string>
+    <string name="share_activity_label">FileRing</string>
+    <string name="pick_file">Pick file</string>
+    <string name="pick_file_sub">Any format</string>
+    <string name="pick_photo">Pick photo</string>
+    <string name="pick_photo_sub">From gallery</string>
+    <string name="share_tip">Share any file from another app to convert it directly with the ring overlay.</string>
+    <string name="recent_title">Recent</string>
+    <string name="clear_all">Clear all</string>
+    <string name="empty_recent">No converted files yet</string>
+    <string name="empty_recent_sub">Files you convert stay on this device.</string>
+    <string name="drag_hint">Drag to a format, release to convert</string>
+    <string name="converting">Converting…</string>
+    <string name="share_action">Share</string>
+    <string name="share_all_action">Share all</string>
+    <string name="save_action">Save</string>
+    <string name="save_all_action">Save folder</string>
+    <string name="save_zip_action">Save ZIP</string>
+    <string name="open_action">Open</string>
+    <string name="delete_action">Delete</string>
+    <string name="again_action">Convert again</string>
+    <string name="done_action">Done</string>
+    <string name="header_mismatch">Renamed · actually %1$s</string>
+    <string name="quality_label">Image quality</string>
+    <string name="haptics_label">Haptic feedback</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_share_item">Share</string>
+    <string name="error_no_file">Could not read the shared file.</string>
+    <string name="saved_toast">Saved %1$s</string>
+    <string name="saved_folder_toast">Saved %1$d files</string>
+    <string name="share_chooser_title">Share</string>
+    <string name="open_chooser_title">Open with</string>
+    <string name="no_viewer_toast">No app found to open this file</string>
+</resources>

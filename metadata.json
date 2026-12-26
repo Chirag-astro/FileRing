@@ -1,0 +1,6 @@
+{
+  "name": "FileRing",
+  "description": "Offline Android file converter that opens as a translucent radial ring from the Share sheet, detects real file types by header, and converts locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
